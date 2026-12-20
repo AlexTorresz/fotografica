@@ -8,7 +8,8 @@
       name="claude:search"
       content="Landing page da gráfica Fotográfica Digital com kits de etiquetas escolares personalizadas, folhas avulsas e papelaria. O visitante escolhe um kit, define a arte e a quantidade num modal, monta a sua lista e envia o pedido pelo WhatsApp. Visual em tons suaves de vinho, índigo, verde-sálvia e cobre tirados da logo, com fotos de produtos."
     />
-    <link rel="icon" href="img/simbolo.webp" />
+    <link rel="icon" type="image/png" href="img/icon.png" />
+    <link rel="apple-touch-icon" href="img/icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -910,6 +911,77 @@
         background: #fff;
         color: var(--wine);
       }
+      /* contato */
+      .contact {
+        background: var(--soft);
+      }
+      .contact-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      @media (max-width: 640px) {
+        .contact-list {
+          grid-template-columns: 1fr;
+        }
+      }
+      .contact-card {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 22px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        color: inherit;
+        text-decoration: none;
+        transition:
+          transform 0.15s,
+          box-shadow 0.15s;
+      }
+      .contact-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgb(0 0 0 / 0.08);
+      }
+      .contact-ic {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        color: #fff;
+      }
+      .contact-ic svg {
+        width: 30px;
+        height: 30px;
+      }
+      .ic-wa {
+        background: #25d366;
+      }
+      .ic-ig {
+        background: radial-gradient(
+          circle at 30% 107%,
+          #fdf497 0%,
+          #fdf497 5%,
+          #fd5949 45%,
+          #d6249f 60%,
+          #285aeb 90%
+        );
+      }
+      .contact-card small {
+        display: block;
+        color: var(--mute);
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .contact-card b {
+        display: block;
+        font-size: 19px;
+        color: var(--head);
+      }
       footer {
         background: light-dark(#fffdfa, #1b1a1f);
         padding: 36px 0;
@@ -1490,6 +1562,59 @@
           <a class="btn" href="#kits">Escolher meu kit</a>
         </div>
       </section>
+
+      <section class="contact" id="contato">
+        <div class="wrap">
+          <div class="head">
+            <div class="kicker">Fale com a gente</div>
+            <h2>Formas de contato</h2>
+          </div>
+          <div class="contact-list">
+            <a
+              class="contact-card"
+              href="https://wa.me/5585988071771"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="contact-ic ic-wa">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"
+                  />
+                </svg>
+              </span>
+              <span>
+                <small>WhatsApp</small>
+                <b>(85) 9.8807-1771</b>
+              </span>
+            </a>
+            <a
+              class="contact-card"
+              href="https://www.instagram.com/a_fotograficadigital/"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="contact-ic ic-ig">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span>
+                <small>Instagram</small>
+                <b>@a_fotograficadigital</b>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -1507,7 +1632,7 @@
             >(85) 9.8807-1771</a
           >
         </div>
-        <div class="proto">Protótipo · fotos ilustrativas</div>
+        <div class="proto">© 2026 Fotográfica Digital. Todos os direitos reservados.</div>
       </div>
     </footer>
 
